@@ -1,18 +1,39 @@
-# Assignment 1 — Web Technologies 1 (Frontend)
+<div align="center">
+
+# 🌐 HTML & CSS Basics
+
+**Personal page, div layout, tribute page and a table with a feedback form.**
+
+Assignment 1 · *Web Technologies 1* · Astana IT University
+
+### [🔗 Open the live website](https://adilzhandev.github.io/AITU-WT-A1/)
+
+![HTML5](https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-styles-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-WT-A1?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-WT-A1?style=flat-square)
+
+[🔗 Live Demo](#-live-demo) •
+[📁 Project Structure](#-project-structure) •
+[📄 Task Descriptions](#-task-descriptions) •
+[🛠️ Running Locally](#-running-locally) •
+[🧭 Navigation](#-navigation)
+
+</div>
+
+---
 
 This project was completed as part of the **Web Technologies 1** course. It consists of four practical HTML/CSS assignments: a personal webpage, a div-based layout, a tribute page, and a table with a feedback form.
-
-**Author:** Adilzhan Kuandykov
 
 ## 🔗 Live Demo
 
 The site is published via GitHub Pages:
-👉 https://adilzhandev.github.io/assignment1-web1/
+👉 https://adilzhandev.github.io/AITU-WT-A1/
 
 ## 📁 Project Structure
 
 ```
-assignment1-web1/
+AITU-WT-A1/
 ├── index.html          # Task 1 — Personal webpage
 ├── task2.html           # Task 2 — Div-based layout (float/position)
 ├── task3.html            # Task 3 — Tribute page (LeBron James)
@@ -45,10 +66,18 @@ A grades table (using `rowspan`, alternating row colors, and a highlighted row) 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/adilzhandev/assignment1-web1.git
+   git clone https://github.com/adilzhandev/AITU-WT-A1.git
    ```
 2. Open `index.html` in a browser (e.g. using the Live Server extension in VS Code) or simply double-click the file.
 
 ## 🧭 Navigation
 
 All pages share a common navigation bar (`navbar.css`) at the top of each page, allowing you to switch between Task 1–4.
+
+---
+
+<div align="center">
+
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
+
+</div>
