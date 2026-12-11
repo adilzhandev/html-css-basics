@@ -74,10 +74,8 @@ A grades table (using `rowspan`, alternating row colors, and a highlighted row) 
 
 All pages share a common navigation bar (`navbar.css`) at the top of each page, allowing you to switch between Task 1–4.
 
----
+## 👤 Author
 
-<div align="center">
+<img src="https://github.com/adilzhandev.png" width="40" align="left">
 
-**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
-
-</div>
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · Astana IT University
